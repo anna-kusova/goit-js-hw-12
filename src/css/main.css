@@ -1,0 +1,144 @@
+.form {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 8px;
+    margin-top: 36px;
+}
+
+.form-input {
+    border: 1px solid #808080;
+    border-radius: 4px;
+    width: 272px;
+    max-height: 40px;
+    background-color: #fff;
+    padding-top: 8px;
+    padding-bottom: 8px;
+    padding-left: 16px;
+
+    line-height: 1.5;
+    letter-spacing: 0.04em;
+    color: #808080;
+    cursor: pointer;
+    transition: border-color 250ms;
+}
+
+.form-input:hover,
+.form-input:focus {
+    border-color: #000;
+}
+
+.form-input:active {
+    border-color: #4e75ff;
+    outline: none;
+}
+
+.form-btn {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    flex-direction: row;
+    gap: 10px;
+    border-radius: 8px;
+    padding: 8px 16px;
+    min-width: 91px;
+    max-height: 40px;
+    border-radius: 8px;
+    padding: 8px 16px;
+    width: 91px;
+    height: 40px;
+    background-color: #4e75ff;
+    border: none;
+
+    font-weight: 500;
+    line-height: 1.5;
+    letter-spacing: 0.04em;
+    color: #fff;
+    transition: background-color 250ms;
+}
+
+.form-btn:hover,
+.form-btn:focus {
+    background-color: #6c8cff;
+}
+
+.loader {
+    display: none; 
+}
+
+.loader.is-visible {
+    display: block;
+    margin: 32px auto;
+    line-height: 1.5;
+    letter-spacing: 0.04em;
+    color: #2e2f42;
+}
+
+.gallery {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 24px;
+    margin-top: 32px;
+}
+
+.gallery-item {
+    width: calc((100% - 48px) / 3);
+    border: 1px solid #808080;
+    /* width: 360px;
+    height: 200px; */
+}
+
+.gallery-img {
+    object-fit: cover;
+}
+
+.info {
+    display: flex;
+    justify-content: space-around;
+    align-items: center;
+    padding-left: 20px;
+    padding-right: 25px;
+
+    font-weight: 400;
+    font-size: 12px;
+    line-height: 2;
+    letter-spacing: 0.04em;
+    color: #2e2f42;
+    height: 48px;
+}
+
+.info-container {
+    display: flex;
+    flex-direction: column;
+}
+
+.load-more {
+    display: block;
+    margin: 32px auto;
+border-radius: 8px;
+    padding: 8px 16px;
+    width: 125px;
+    height: 40px;
+    font-size: 16px;
+    font-weight: 500;
+line-height: 1.5;
+    letter-spacing: 0.04em;
+    color: #fff;
+    background-color: #4e75ff;
+    border: none;
+    transition: background-color 250ms;
+}
+
+.load-more:hover,
+.load-more:focus {
+    background-color: #6c8cff;
+}
+
+.load-more:active {
+    transform: scale(0.97);
+}
+
+.is-hidden {
+    display: none;
+}
