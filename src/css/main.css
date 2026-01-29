@@ -57,9 +57,13 @@
     transition: background-color 250ms;
 }
 
-.form-btn:hover,
-.form-btn:focus {
-    background-color: #6c8cff;
+.form-input:hover {
+    border-color: #000;
+}
+
+.form-input:focus {
+    border-color: #4e75ff;
+    outline: none;
 }
 
 .loader {
